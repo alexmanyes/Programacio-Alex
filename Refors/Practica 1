@@ -1,1 +1,21 @@
+print ("")
 
+
+#Demanar dades a l'usuari
+nom = input("Nom: ")
+entradas = int(input("Quantes entrades vols? "))
+preu = float(input("Preu per entrada: "))
+
+#Preu total
+total = entradas * preu
+
+#Si compra 4 o més entrades, restar 5 euros al total
+if entradas >= 4:
+    total = total - 5
+    print("Descompte aplicat!")
+else:
+    print("Sense descompte.")
+
+
+#Mostrar resultat
+print("Hola", nom + ",", "el total a pagar es:", total, "euros")
