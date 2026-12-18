@@ -3,6 +3,7 @@ numeros = [12, 7, 5, 20, 33, 8, 14, 9]
 suma_parells = 0
 comptador_senars = 0
 
+#Recórrer la llista de números i calcular la suma dels parells i el nombre de senars
 for i in range(len(numeros)):
     if numeros[i] % 2 == 0:
         suma_parells = suma_parells + numeros[i]
