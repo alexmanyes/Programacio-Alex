@@ -1,1 +1,13 @@
+print ("")
 
+#Demanar a l'usuari números inicial i final
+inici = int(input("Número inicial: "))
+fi = int(input("Número final: "))
+
+#Trobar els múltiples de 3 
+print("Múltiples de 3 trobats:")
+for num in range(inici, fi + 1):
+  if num % 3 == 0:
+    print(num)
+
+print ("")
