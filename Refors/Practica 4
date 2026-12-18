@@ -1,1 +1,26 @@
+#Valors inicials
+secret = 7
+intents = 0
+max_intents = 4
+encertat = False
 
+print("")
+
+#Bucle per demanar a l'usuari que endevini el número secret
+while intents < max_intents:
+    num =   int(input("Endevina el número (1-10): "))
+    intents += 1
+
+    if num == secret:
+        print("Enhorabona! L'has encertat!")
+        encertat = True
+        break
+    elif num < secret:
+        print("És més gran.")
+    else:
+        print("És més petit.")
+
+if not encertat:
+    print("Has esgotat els intents. El número era el", secret)
+
+print("")
